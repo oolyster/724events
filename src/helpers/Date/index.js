@@ -13,4 +13,5 @@ export const MONTHS = {
   12: "décembre",
 };
 
-export const getMonth = (date) => MONTHS[date.getMonth()];
+// correction du mois en ajoutant +1
+export const getMonth = (date) => MONTHS[date.getMonth() + 1];
